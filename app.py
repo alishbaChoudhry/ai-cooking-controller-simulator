@@ -21,7 +21,7 @@ from cooking_controller.controller import (
 )
 from cooking_controller.critic import Critic
 from cooking_controller.errors import ExecutionBlocked
-from cooking_controller.gemini_client import GeminiClient, SimulatedOutageClient
+from cooking_controller.gemini_client import GroqClient, SimulatedOutageClient
 from cooking_controller.planner import Planner
 from cooking_controller.recovery import RecoveryAgent
 from cooking_controller.schemas import UserProfile, parse_list, plan_fingerprint, validate_profile
@@ -64,15 +64,15 @@ for _key, _val in DEFAULT_STATE.items():
 # Helpers
 # --------------------------------------------------------------------------- #
 @st.cache_resource(show_spinner=False)
-def _gemini(api_key: str, model: str) -> GeminiClient:
-    return GeminiClient(api_key, model)
+def _groq(api_key: str, model: str) -> GroqClient:
+    return GroqClient(api_key, model)
 
 
 def get_llm():
     """Return the active LLM client (real Gemini, or the outage simulator for AT-12)."""
     if S.get("outage"):
         return SimulatedOutageClient()
-    return _gemini(SETTINGS.api_key, SETTINGS.model)
+    return _groq(SETTINGS.api_key, SETTINGS.model)
 
 
 def reset_session() -> None:
