@@ -94,8 +94,8 @@ INJECT_LOW_WATER_ML: Final[float] = 60.0
 # --------------------------------------------------------------------------- #
 # Misc
 # --------------------------------------------------------------------------- #
-DEFAULT_GEMINI_MODEL: Final[str] = "gemini-3.8-flash"
-GEMINI_TIMEOUT_S: Final[float] = 30.0
+DEFAULT_GROQ_MODEL: Final[str] = "openai/gpt-oss-120b"
+GROQ_TIMEOUT_S: Final[float] = 30.0
 PANTRY_STAPLES: Final[tuple[str, ...]] = (
     "salt", "water", "oil", "cooking oil", "black pepper", "pepper", "sugar",
 )
