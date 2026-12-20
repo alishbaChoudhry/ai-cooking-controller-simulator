@@ -1,0 +1,11 @@
+# Copy this file to ".env" for local development. NEVER commit the real ".env".
+# Get a key from Google AI Studio: https://aistudio.google.com/apikey
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# Optional: override the Gemini model (default is set in cooking_controller/constants.py)
+# GEMINI_MODEL=gemini-3.8-flash
+
+# Optional, default 0. Developer-only switch: when 1 AND no API key is configured, the Gemini
+# Critic gate is bypassed so the app can be exercised offline. Python validation, all safety
+# overrides and explicit user approval still apply. Keep 0 for the real demo.
+OFFLINE_DEMO_MODE=0

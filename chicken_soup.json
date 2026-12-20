@@ -1,0 +1,225 @@
+{
+  "recipe_name": "Chicken Vegetable Soup",
+  "description": "A light, warming chicken soup simmered with carrot, onion, garlic and ginger.",
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "chicken",
+      "quantity": 250,
+      "unit": "g"
+    },
+    {
+      "name": "carrot",
+      "quantity": 1,
+      "unit": "piece"
+    },
+    {
+      "name": "onion",
+      "quantity": 1,
+      "unit": "piece"
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 3,
+      "unit": "piece"
+    },
+    {
+      "name": "ginger paste",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "quantity": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "tsp"
+    }
+  ],
+  "allergy_declarations": [],
+  "substitutions": [],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Fill the pot",
+      "instruction": "Add water, chicken, onion, garlic, ginger paste and salt.",
+      "command_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Bring to a boil",
+      "instruction": "Heat to 100 °C and stir gently.",
+      "command_ids": [
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Simmer the stock",
+      "instruction": "Lower to 90 °C and simmer so the chicken cooks through.",
+      "command_ids": [
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Add vegetables",
+      "instruction": "Add carrot and black pepper, then stir.",
+      "command_ids": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Finish",
+      "instruction": "Let the soup rest on gentle heat, then switch off.",
+      "command_ids": [
+        "c15",
+        "c16"
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "id": "c1",
+      "command": "add_water",
+      "params": {
+        "amount_ml": 800
+      }
+    },
+    {
+      "id": "c2",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "chicken",
+        "quantity": 250,
+        "unit": "g"
+      }
+    },
+    {
+      "id": "c3",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "onion",
+        "quantity": 1,
+        "unit": "piece"
+      }
+    },
+    {
+      "id": "c4",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "garlic cloves",
+        "quantity": 3,
+        "unit": "piece"
+      }
+    },
+    {
+      "id": "c5",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "ginger paste",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "c6",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "c7",
+      "command": "set_temperature",
+      "params": {
+        "temperature_c": 100
+      }
+    },
+    {
+      "id": "c8",
+      "command": "stir",
+      "params": {
+        "rpm": 30
+      }
+    },
+    {
+      "id": "c9",
+      "command": "wait",
+      "params": {
+        "seconds": 180
+      }
+    },
+    {
+      "id": "c10",
+      "command": "set_temperature",
+      "params": {
+        "temperature_c": 90
+      }
+    },
+    {
+      "id": "c11",
+      "command": "wait",
+      "params": {
+        "seconds": 480
+      }
+    },
+    {
+      "id": "c12",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "carrot",
+        "quantity": 1,
+        "unit": "piece"
+      }
+    },
+    {
+      "id": "c13",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "black pepper",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "c14",
+      "command": "stir",
+      "params": {
+        "rpm": 40
+      }
+    },
+    {
+      "id": "c15",
+      "command": "wait",
+      "params": {
+        "seconds": 300
+      }
+    },
+    {
+      "id": "c16",
+      "command": "burner_off",
+      "params": {
+        "reason": "Soup is ready"
+      }
+    }
+  ]
+}

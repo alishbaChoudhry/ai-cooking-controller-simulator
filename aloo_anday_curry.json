@@ -1,0 +1,303 @@
+{
+  "recipe_name": "Aloo Anday Curry",
+  "description": "A simmered potato and boiled-egg curry in a tomato-onion gravy with everyday spices.",
+  "servings": 2,
+  "ingredients": [
+    {
+      "name": "boiled eggs",
+      "quantity": 2,
+      "unit": "piece"
+    },
+    {
+      "name": "potato",
+      "quantity": 2,
+      "unit": "piece"
+    },
+    {
+      "name": "onion",
+      "quantity": 1,
+      "unit": "piece"
+    },
+    {
+      "name": "tomato",
+      "quantity": 2,
+      "unit": "piece"
+    },
+    {
+      "name": "cooking oil",
+      "quantity": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "cumin seeds",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "turmeric",
+      "quantity": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "red chilli powder",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "coriander powder",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "tsp"
+    }
+  ],
+  "allergy_declarations": [
+    "egg"
+  ],
+  "substitutions": [],
+  "steps": [
+    {
+      "step": 1,
+      "title": "Build the base",
+      "instruction": "Add water, oil, onion and cumin seeds to the pot.",
+      "command_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Soften the onion",
+      "instruction": "Heat to 100 °C and stir.",
+      "command_ids": [
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Add tomato and spices",
+      "instruction": "Add tomato, turmeric, chilli, coriander and salt, then stir.",
+      "command_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Cook the potato",
+      "instruction": "Add potato and simmer at 95 °C until tender.",
+      "command_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Add the eggs",
+      "instruction": "Add the boiled eggs and warm them through.",
+      "command_ids": [
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "step": 6,
+      "title": "Finish",
+      "instruction": "Switch the burner off.",
+      "command_ids": [
+        "c22"
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "id": "c1",
+      "command": "add_water",
+      "params": {
+        "amount_ml": 500
+      }
+    },
+    {
+      "id": "c2",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "cooking oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      }
+    },
+    {
+      "id": "c3",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "onion",
+        "quantity": 1,
+        "unit": "piece"
+      }
+    },
+    {
+      "id": "c4",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "cumin seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "c5",
+      "command": "set_temperature",
+      "params": {
+        "temperature_c": 100
+      }
+    },
+    {
+      "id": "c6",
+      "command": "stir",
+      "params": {
+        "rpm": 40
+      }
+    },
+    {
+      "id": "c7",
+      "command": "wait",
+      "params": {
+        "seconds": 180
+      }
+    },
+    {
+      "id": "c8",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "tomato",
+        "quantity": 2,
+        "unit": "piece"
+      }
+    },
+    {
+      "id": "c9",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "turmeric",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "c10",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "red chilli powder",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "c11",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "coriander powder",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "c12",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "c13",
+      "command": "stir",
+      "params": {
+        "rpm": 60
+      }
+    },
+    {
+      "id": "c14",
+      "command": "wait",
+      "params": {
+        "seconds": 120
+      }
+    },
+    {
+      "id": "c15",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "potato",
+        "quantity": 2,
+        "unit": "piece"
+      }
+    },
+    {
+      "id": "c16",
+      "command": "set_temperature",
+      "params": {
+        "temperature_c": 95
+      }
+    },
+    {
+      "id": "c17",
+      "command": "stir",
+      "params": {
+        "rpm": 20
+      }
+    },
+    {
+      "id": "c18",
+      "command": "wait",
+      "params": {
+        "seconds": 420
+      }
+    },
+    {
+      "id": "c19",
+      "command": "add_ingredient",
+      "params": {
+        "ingredient": "boiled eggs",
+        "quantity": 2,
+        "unit": "piece"
+      }
+    },
+    {
+      "id": "c20",
+      "command": "stir",
+      "params": {
+        "rpm": 15
+      }
+    },
+    {
+      "id": "c21",
+      "command": "wait",
+      "params": {
+        "seconds": 120
+      }
+    },
+    {
+      "id": "c22",
+      "command": "burner_off",
+      "params": {
+        "reason": "Curry is ready"
+      }
+    }
+  ]
+}
