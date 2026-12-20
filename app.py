@@ -290,15 +290,15 @@ def frames_to_plan(base, ing_df, sub_df, step_df, cmd_df, servings: int, declara
 def render_sidebar() -> None:
     with st.sidebar:
         st.header("🍲 Cooking Controller")
-        st.caption("Gemini suggests. Python validates and controls.")
+        st.caption("Groq suggests. Python validates and controls.")
         if SETTINGS.has_api_key:
-            st.success(f"Gemini configured ({SETTINGS.model})")
+            st.success(f"Groq configured ({SETTINGS.model})")
         else:
-            st.warning("Gemini API key not set. Planning falls back to predefined recipes; the Critic cannot approve.")
+            st.warning("Groq API key not set. Planning falls back to predefined recipes; the Critic cannot approve.")
         if SETTINGS.offline_demo:
             st.error("OFFLINE DEMO MODE is ON: the Gemini Critic gate is bypassed. Python validation and user approval still apply.")
 
-        st.toggle("Simulate Gemini outage (test AT-12)", key="outage",
+        st.toggle("Simulate Groq outage (test AT-12)", key="outage",
                   help="Every Gemini call fails, to demonstrate the safe fallback behaviour.")
 
         ctrl: Controller | None = S.controller
@@ -324,7 +324,7 @@ def render_form() -> None:
     recipes = planner.list_recipes()
     options = [r[0] for r in recipes] + ["__other__"]
     names = {r[0]: f"{r[1]} (predefined)" for r in recipes}
-    names["__other__"] = "Another dish (generate with Gemini)"
+    names["__other__"] = "Another dish (generate with Groq)"
 
     c1, c2 = st.columns(2)
     with c1:
