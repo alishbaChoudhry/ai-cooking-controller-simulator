@@ -296,7 +296,7 @@ def render_sidebar() -> None:
         else:
             st.warning("Groq API key not set. Planning falls back to predefined recipes; the Critic cannot approve.")
         if SETTINGS.offline_demo:
-            st.error("OFFLINE DEMO MODE is ON: the Gemini Critic gate is bypassed. Python validation and user approval still apply.")
+            st.error("OFFLINE DEMO MODE is ON: the Grok Critic gate is bypassed. Python validation and user approval still apply.")
 
         st.toggle("Simulate Groq outage (test AT-12)", key="outage",
                   help="Every Gemini call fails, to demonstrate the safe fallback behaviour.")
